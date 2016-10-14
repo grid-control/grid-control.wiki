@@ -1,0 +1,3 @@
+* The stable version of grid-control is managed in the **master** branch.
+* The latest official development version is managed in the **testing** branch, and users are invited to test this version if they want to give feedback. In general, source code contributions and pull requests should be performed against this branch.
+* All other branches are private branches and should not be used in general.
