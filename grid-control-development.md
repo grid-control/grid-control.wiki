@@ -1,3 +1,4 @@
 * The stable version of grid-control is managed in the **master** branch.
-* The latest official development version is managed in the **testing** branch, and users are invited to test this version if they want to give feedback. In general, source code contributions and pull requests should be performed against this branch.
-* All other branches are private branches and should not be used in general.
+* The latest official development version is managed in the **testing** branch, and users are invited to test this version if they want to give feedback. In general, pull requests should be performed against this branch.
+* Source code contributions should be done in a dedicated feature branch (eg. **fixing_xyz** or **new_feature_abc**). To add the new feature to the central repository, please create a pull request against the **testing** branch.
+* All other branches in the official repository are private branches and should not be used in general.
