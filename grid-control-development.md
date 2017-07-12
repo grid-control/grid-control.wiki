@@ -11,4 +11,4 @@
   * `test_testsuite.sh python2`
   * `test_testsuite.sh python3`
 * check out the **grid-control/source_check** repository into the testsuite directory and run the script `prepare_commit.sh` to check the source code and update some auxiliary files
-* go to github and create the pull request against the testing branch
+* go to github and create the pull request against the **testing** branch
