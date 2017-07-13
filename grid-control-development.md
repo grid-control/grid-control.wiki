@@ -25,4 +25,4 @@ grid-control contains some very useful debugging tools to diagnose a "stuck" pro
   *  from the debug console with the `trace` command
   *  with the hidden `--debug-trace` command line option, that allows to specify filter options (eg. `--debug-trace filename=xyz --debug-trace lineno=123`)
 
-* If grid-control is not responding to signals, the current function call stack can be requested by creating a file called `gc_debug_stack.log`. A watchdog thread will check for this file every minute and fill it with the stack. 
+* If grid-control is not responding to signals, the current function call stack can be requested by creating a file called `gc_debug_stack.log` in the current directory of the grid-control process. A watchdog thread will check for this file every minute and fill it with the stack.
