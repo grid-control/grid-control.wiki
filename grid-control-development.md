@@ -36,3 +36,12 @@ grid-control contains some very useful debugging tools to diagnose a "stuck" pro
   *  with the hidden `--debug-trace` command line option, that allows to specify filter options (eg. `--debug-trace filename=xyz --debug-trace lineno=123`)
 
 * If grid-control is not responding to signals, the current function call stack can be requested by creating a file called `gc_debug_stack.log` in the current directory of the grid-control process. A watchdog thread will check for this file every minute and fill it with the stack.
+
+# Release checklist
+
+* Run prepare_commit.sh (see above) to update version / NOTICE / docs / etc - and fix all  issues
+* Create signed tag: `git tag -s r12345` -u 90C0F1B5214EFC867CDA2E4970DC5B60A4D0311D
+* Push tags with: `git push --tags`
+* Upload _source distribution_ to pypitest / pypi: `python setup.py sdist upload -r pypitest -s -i 90C0F1B5214EFC867CDA2E4970DC5B60A4D0311D`
+* Upload _binary distribution_ to pypitest / pypi: `python setup.py bdist_wheel upload -r pypitest -s -i 90C0F1B5214EFC867CDA2E4970DC5B60A4D0311D`
+* Create the release [on github](https://github.com/grid-control/grid-control/releases/new)
