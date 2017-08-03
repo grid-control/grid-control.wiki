@@ -1,3 +1,10 @@
+# Branches
+
+* The stable version of grid-control is managed in the **master** branch.
+* The latest official development version is managed in the **testing** branch, and users are invited to test this version if they want to give feedback. In general, pull requests should be performed against this branch.
+* Source code contributions should be done in a dedicated feature branch (eg. **fixing_xyz** or **new_feature_abc**). In order to add the new feature to the central repository, please create a pull request against the **testing** branch.
+* All other branches in the official repository are private branches and should not be used in general.
+
 # Deployment (for developers)
 
 In order to check out a **complete** development environment for grid-control, the following steps need to be taken:
@@ -7,13 +14,6 @@ In order to check out a **complete** development environment for grid-control, t
 * `git clone https://github.com/grid-control/testsuite.git -b testing`
 * `cd testsuite`
 * `git clone https://github.com/grid-control/source_check.git -b master`
-
-# Branches
-
-* The stable version of grid-control is managed in the **master** branch.
-* The latest official development version is managed in the **testing** branch, and users are invited to test this version if they want to give feedback. In general, pull requests should be performed against this branch.
-* Source code contributions should be done in a dedicated feature branch (eg. **fixing_xyz** or **new_feature_abc**). In order to add the new feature to the central repository, please create a pull request against the **testing** branch.
-* All other branches in the official repository are private branches and should not be used in general.
 
 # Pull request checklist
 
