@@ -1,4 +1,4 @@
-# Deployment
+# Deployment (for developers)
 
 In order to check out a **complete** development environment for grid-control, the following steps need to be taken:
 
