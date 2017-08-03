@@ -1,3 +1,13 @@
+# Deployment
+
+In order to check out a **complete** development environment for grid-control, the following steps need to be taken:
+
+* `git clone https://github.com/grid-control/grid-control.git -b testing`
+* `cd grid-control`
+* `git clone https://github.com/grid-control/testsuite.git -b testing`
+* `cd testsuite`
+* `git clone https://github.com/grid-control/source_check.git -b master`
+
 # Branches
 
 * The stable version of grid-control is managed in the **master** branch.
